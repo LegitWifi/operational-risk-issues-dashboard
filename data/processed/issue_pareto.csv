@@ -1,0 +1,39 @@
+issue,risk_theme,complaints,dispute_pct,share_pct,cumulative_pct,rank
+"Account opening, closing, or management",Account Lifecycle,37349,20.9,21.6,21.6,1
+Deposits and withdrawals,Payments & Transactions,22491,19.3,13.0,34.7,2
+Billing disputes,Billing & Fees,14827,22.9,8.6,43.3,3
+Problems caused by my funds being low,Billing & Fees,11688,15.9,6.8,50.1,4
+Other,Other,9144,23.8,5.3,55.4,5
+Identity theft / Fraud / Embezzlement,Fraud & Security,8330,19.7,4.8,60.2,6
+"Making/receiving payments, sending money",Payments & Transactions,7266,20.6,4.2,64.4,7
+Closing/Cancelling account,Account Lifecycle,6291,22.5,3.6,68.0,8
+Using a debit or ATM card,Payments & Transactions,6017,20.3,3.5,71.5,9
+APR or interest rate,Billing & Fees,5463,20.1,3.2,74.7,10
+Late fee,Billing & Fees,3576,14.4,2.1,76.8,11
+Customer service / Customer relations,Customer Service,3458,20.7,2.0,78.8,12
+Delinquent account,Collections & Hardship,3155,20.8,1.8,80.6,13
+Credit determination,Account Lifecycle,3013,23.6,1.7,82.3,14
+Advertising and marketing,Sales & Marketing Conduct,2894,23.3,1.7,84.0,15
+Rewards,Sales & Marketing Conduct,2866,27.2,1.7,85.7,16
+Credit card protection / Debt protection,Sales & Marketing Conduct,2689,23.8,1.6,87.2,17
+Transaction issue,Payments & Transactions,2654,20.0,1.5,88.8,18
+Billing statement,Billing & Fees,2590,18.4,1.5,90.3,19
+Payoff process,Payments & Transactions,2277,17.9,1.3,91.6,20
+Credit line increase/decrease,Account Lifecycle,2146,26.3,1.2,92.8,21
+Other fee,Billing & Fees,2141,14.1,1.2,94.1,22
+Unsolicited issuance of credit card,Fraud & Security,1815,16.4,1.1,95.1,23
+Credit reporting,Credit Reporting,1696,24.5,1.0,96.1,24
+Balance transfer,Payments & Transactions,1104,19.2,0.6,96.8,25
+Collection practices,Collections & Hardship,1001,20.4,0.6,97.3,26
+Collection debt dispute,Collections & Hardship,901,23.5,0.5,97.9,27
+Forbearance / Workout plans,Collections & Hardship,547,25.9,0.3,98.2,28
+Application processing delay,Account Lifecycle,522,19.5,0.3,98.5,29
+Privacy,Fraud & Security,485,26.0,0.3,98.8,30
+Bankruptcy,Collections & Hardship,441,24.0,0.3,99.0,31
+Arbitration,Sales & Marketing Conduct,341,26.4,0.2,99.2,32
+Sale of account,Account Lifecycle,337,19.6,0.2,99.4,33
+Cash advance,Payments & Transactions,243,29.5,0.1,99.6,34
+Balance transfer fee,Billing & Fees,219,19.2,0.1,99.7,35
+Overlimit fee,Billing & Fees,213,17.3,0.1,99.8,36
+Cash advance fee,Billing & Fees,194,19.5,0.1,99.9,37
+Convenience checks,Payments & Transactions,145,22.9,0.1,100.0,38

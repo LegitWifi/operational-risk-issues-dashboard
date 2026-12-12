@@ -1,0 +1,15 @@
+{
+  "name": "Operational Risk",
+  "dataColors": ["#1F4E79", "#9AA5B1", "#C0392B", "#E3A33B", "#2E8B57", "#5B6770", "#7FA7C9", "#C7CCD1"],
+  "background": "#FFFFFF",
+  "foreground": "#1A1A1A",
+  "tableAccent": "#1F4E79",
+  "good": "#2E8B57",
+  "neutral": "#E3A33B",
+  "bad": "#C0392B",
+  "textClasses": {
+    "title": {"fontFace": "Segoe UI Semibold", "fontSize": 14, "color": "#1A1A1A"},
+    "label": {"fontFace": "Segoe UI", "fontSize": 10, "color": "#333333"},
+    "callout": {"fontFace": "Segoe UI Semibold", "fontSize": 24, "color": "#1A1A1A"}
+  }
+}

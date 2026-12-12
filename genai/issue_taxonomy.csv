@@ -1,0 +1,39 @@
+issue,risk_theme,rationale
+Identity theft / Fraud / Embezzlement,Fraud & Security,Unauthorised access or misuse of a customer's account or identity
+Unsolicited issuance of credit card,Fraud & Security,Card issued without the customer's request; also a possible sign of identity misuse
+Privacy,Fraud & Security,Handling or disclosure of personal data
+Billing disputes,Billing & Fees,Customer disputes charges on a bill
+Billing statement,Billing & Fees,Errors or confusion in the statement itself
+APR or interest rate,Billing & Fees,Pricing applied to the account
+Late fee,Billing & Fees,Fee charged for late payment
+Other fee,Billing & Fees,Other account fees
+Balance transfer fee,Billing & Fees,Fee charged on a balance transfer
+Overlimit fee,Billing & Fees,Fee charged for exceeding the credit limit
+Cash advance fee,Billing & Fees,Fee charged on a cash advance
+Problems caused by my funds being low,Billing & Fees,Overdraft and insufficient-funds fees and their knock-on effects
+"Account opening, closing, or management",Account Lifecycle,"Opening, maintaining or closing a bank account"
+Closing/Cancelling account,Account Lifecycle,Closing or cancelling a card account
+Application processing delay,Account Lifecycle,Delay in processing an application
+Credit determination,Account Lifecycle,Decision to approve or decline credit
+Credit line increase/decrease,Account Lifecycle,Change to the credit limit
+Sale of account,Account Lifecycle,Account sold or transferred to another firm
+Deposits and withdrawals,Payments & Transactions,Money moving in or out of an account
+"Making/receiving payments, sending money",Payments & Transactions,Payments and transfers
+Using a debit or ATM card,Payments & Transactions,Card usage at ATMs or merchants
+Transaction issue,Payments & Transactions,Problems with an individual transaction
+Payoff process,Payments & Transactions,Paying off the balance
+Balance transfer,Payments & Transactions,Moving a balance between cards
+Cash advance,Payments & Transactions,Withdrawing cash on a credit card
+Convenience checks,Payments & Transactions,Cheques drawn against a credit line
+Delinquent account,Collections & Hardship,Account in arrears
+Collection practices,Collections & Hardship,Conduct of collection activity
+Collection debt dispute,Collections & Hardship,Customer disputes the debt being collected
+Forbearance / Workout plans,Collections & Hardship,Hardship and repayment arrangements
+Bankruptcy,Collections & Hardship,Account treatment during bankruptcy
+Advertising and marketing,Sales & Marketing Conduct,How products were advertised or sold
+Rewards,Sales & Marketing Conduct,Delivery of promised rewards or benefits
+Credit card protection / Debt protection,Sales & Marketing Conduct,Sale and handling of add-on protection products
+Arbitration,Sales & Marketing Conduct,Use of arbitration clauses
+Credit reporting,Credit Reporting,Information the firm reported to credit bureaus
+Customer service / Customer relations,Customer Service,Quality of service received
+Other,Other,Not classified by the customer into a specific issue

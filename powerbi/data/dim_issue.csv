@@ -1,0 +1,39 @@
+issue_key,issue,risk_theme
+1,Identity theft / Fraud / Embezzlement,Fraud & Security
+2,Unsolicited issuance of credit card,Fraud & Security
+3,Privacy,Fraud & Security
+4,Billing disputes,Billing & Fees
+5,Billing statement,Billing & Fees
+6,APR or interest rate,Billing & Fees
+7,Late fee,Billing & Fees
+8,Other fee,Billing & Fees
+9,Balance transfer fee,Billing & Fees
+10,Overlimit fee,Billing & Fees
+11,Cash advance fee,Billing & Fees
+12,Problems caused by my funds being low,Billing & Fees
+13,"Account opening, closing, or management",Account Lifecycle
+14,Closing/Cancelling account,Account Lifecycle
+15,Application processing delay,Account Lifecycle
+16,Credit determination,Account Lifecycle
+17,Credit line increase/decrease,Account Lifecycle
+18,Sale of account,Account Lifecycle
+19,Deposits and withdrawals,Payments & Transactions
+20,"Making/receiving payments, sending money",Payments & Transactions
+21,Using a debit or ATM card,Payments & Transactions
+22,Transaction issue,Payments & Transactions
+23,Payoff process,Payments & Transactions
+24,Balance transfer,Payments & Transactions
+25,Cash advance,Payments & Transactions
+26,Convenience checks,Payments & Transactions
+27,Delinquent account,Collections & Hardship
+28,Collection practices,Collections & Hardship
+29,Collection debt dispute,Collections & Hardship
+30,Forbearance / Workout plans,Collections & Hardship
+31,Bankruptcy,Collections & Hardship
+32,Advertising and marketing,Sales & Marketing Conduct
+33,Rewards,Sales & Marketing Conduct
+34,Credit card protection / Debt protection,Sales & Marketing Conduct
+35,Arbitration,Sales & Marketing Conduct
+36,Credit reporting,Credit Reporting
+37,Customer service / Customer relations,Customer Service
+38,Other,Other

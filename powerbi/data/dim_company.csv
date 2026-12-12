@@ -1,0 +1,666 @@
+company_key,company,company_group,peer_label
+1,Bank of America,Bank of America,Firm A
+2,Citibank,Citibank,Firm B
+3,JPMorgan Chase & Co.,JPMorgan Chase & Co.,Firm C
+4,Wells Fargo & Company,Wells Fargo & Company,Firm D
+5,Capital One,Capital One,Firm E
+6,Synchrony Financial,Synchrony Financial,Firm F
+7,Amex,Amex,Firm G
+8,U.S. Bancorp,U.S. Bancorp,Firm H
+9,Discover,Discover,Firm I
+10,TD Bank US Holding Company,TD Bank US Holding Company,Firm J
+11,PNC Bank N.A.,All other firms,All other firms
+12,Barclays PLC,All other firms,All other firms
+13,"SunTrust Banks, Inc.",All other firms,All other firms
+14,USAA Savings,All other firms,All other firms
+15,"Citizens Financial Group, Inc.",All other firms,All other firms
+16,Regions Financial Corporation,All other firms,All other firms
+17,Fifth Third Financial Corporation,All other firms,All other firms
+18,BB&T Financial,All other firms,All other firms
+19,HSBC North America Holdings Inc.,All other firms,All other firms
+20,Santander Bank US,All other firms,All other firms
+21,"PayPal Holdings, Inc.",All other firms,All other firms
+22,Navy FCU,All other firms,All other firms
+23,BBVA Compass,All other firms,All other firms
+24,M&T Bank Corporation,All other firms,All other firms
+25,KeyCorp,All other firms,All other firms
+26,TCF National Bank,All other firms,All other firms
+27,Comerica,All other firms,All other firms
+28,The Huntington National Bank,All other firms,All other firms
+29,Ally Financial Inc.,All other firms,All other firms
+30,First National Bank of Omaha,All other firms,All other firms
+31,Bank of the West,All other firms,All other firms
+32,BMO Harris,All other firms,All other firms
+33,Union Bank,All other firms,All other firms
+34,Alliance Data Card Services,All other firms,All other firms
+35,First Niagara Bank,All other firms,All other firms
+36,Pentagon FCU,All other firms,All other firms
+37,Synovus Bank,All other firms,All other firms
+38,People's United Bank,All other firms,All other firms
+39,"Fidelity National Information Services, Inc. (FNIS)",All other firms,All other firms
+40,"Continental Finance Company, LLC",All other firms,All other firms
+41,FirstMerit Bank,All other firms,All other firms
+42,Webster Bank,All other firms,All other firms
+43,Banco Popular de Puerto Rico,All other firms,All other firms
+44,First Data Corporation,All other firms,All other firms
+45,State Farm Bank,All other firms,All other firms
+46,Banco Popular North America,All other firms,All other firms
+47,Encore Capital Group,All other firms,All other firms
+48,Scottrade Bank,All other firms,All other firms
+49,Zions Bancorporation,All other firms,All other firms
+50,New York Community Bank,All other firms,All other firms
+51,Commerce Bank,All other firms,All other firms
+52,"NetSpend Corporation,  a TSYS Company",All other firms,All other firms
+53,BNY Mellon,All other firms,All other firms
+54,"First Citizens BancShares, Inc.",All other firms,All other firms
+55,"Empowerment Ventures, LLC",All other firms,All other firms
+56,First Tennessee Bank,All other firms,All other firms
+57,Sterling Jewelers Inc.,All other firms,All other firms
+58,Associated Bank,All other firms,All other firms
+59,BOK Financial Corp,All other firms,All other firms
+60,CIT Bank National Association,All other firms,All other firms
+61,Arvest Bank,All other firms,All other firms
+62,Astoria Bank,All other firms,All other firms
+63,UMB Bank,All other firms,All other firms
+64,"Portfolio Recovery Associates, Inc.",All other firms,All other firms
+65,Army and Air Force Exchange Service,All other firms,All other firms
+66,FirstBank of Puerto Rico,All other firms,All other firms
+67,Valley National Bank,All other firms,All other firms
+68,Charles Schwab Bank,All other firms,All other firms
+69,First National Bank of Pennsylvania,All other firms,All other firms
+70,Whitney Bank,All other firms,All other firms
+71,Flagstar Bank,All other firms,All other firms
+72,Resurgent Capital Services L.P.,All other firms,All other firms
+73,E*Trade Bank,All other firms,All other firms
+74,State Employee's Credit Union,All other firms,All other firms
+75,Umpqua Holdings Corporation,All other firms,All other firms
+76,Bank of Hawaii,All other firms,All other firms
+77,BancorpSouth Bank,All other firms,All other firms
+78,Experian,All other firms,All other firms
+79,IBERIABANK,All other firms,All other firms
+80,"Colony Brands, Inc.",All other firms,All other firms
+81,Ocwen,All other firms,All other firms
+82,FirstBank,All other firms,All other firms
+83,Banco Santander Puerto Rico,All other firms,All other firms
+84,Santander Consumer USA Holdings Inc,All other firms,All other firms
+85,Atlanticus Services Corporation,All other firms,All other firms
+86,Equifax,All other firms,All other firms
+87,"OneMain Financial Holdings, LLC",All other firms,All other firms
+88,Rabobank,All other firms,All other firms
+89,East West Bank,All other firms,All other firms
+90,EverBank,All other firms,All other firms
+91,First Hawaiian Bank,All other firms,All other firms
+92,Morgan Stanley,All other firms,All other firms
+93,The Western Union Company,All other firms,All other firms
+94,Washington Federal,All other firms,All other firms
+95,Goldman Sachs Bank USA,All other firms,All other firms
+96,BankUnited,All other firms,All other firms
+97,Boeing Employees' Credit Union,All other firms,All other firms
+98,"Expert Global Solutions, Inc.",All other firms,All other firms
+99,"IMC Capital, LLC",All other firms,All other firms
+100,Investors Bank,All other firms,All other firms
+101,"Apple Financial Holdings, Inc",All other firms,All other firms
+102,UBS Bank,All other firms,All other firms
+103,Frost Bank,All other firms,All other firms
+104,Old National Bank,All other firms,All other firms
+105,Trustmark Corporation,All other firms,All other firms
+106,"Prosperity Bancshares, Inc",All other firms,All other firms
+107,The Northern Trust Company,All other firms,All other firms
+108,"Early Warning Services, LLC",All other firms,All other firms
+109,"TransUnion Intermediate Holdings, Inc.",All other firms,All other firms
+110,Ditech Financial LLC,All other firms,All other firms
+111,"Cavalry Investments, LLC",All other firms,All other firms
+112,First Republic Bank,All other firms,All other firms
+113,City National Bank,All other firms,All other firms
+114,Nationstar Mortgage,All other firms,All other firms
+115,Google Inc.,All other firms,All other firms
+116,"MB Financial, INC",All other firms,All other firms
+117,JPay Inc.,All other firms,All other firms
+118,CoreLogic,All other firms,All other firms
+119,OCC,All other firms,All other firms
+120,SquareTwo Financial Corporation,All other firms,All other firms
+121,Deutsche Bank,All other firms,All other firms
+122,"Total Card, Inc.",All other firms,All other firms
+123,"Convergent Resources, Inc.",All other firms,All other firms
+124,"GreenSky Trade Credit, LLC",All other firms,All other firms
+125,GM Financial,All other firms,All other firms
+126,Third Federal Savings & Loan,All other firms,All other firms
+127,Sallie Mae,All other firms,All other firms
+128,Blackhawk Network Holdings Inc.,All other firms,All other firms
+129,"Conn's, Inc.",All other firms,All other firms
+130,SchoolsFirst Federal Credit Union,All other firms,All other firms
+131,"Navient Solutions, LLC.",All other firms,All other firms
+132,"First Midwest Bancorp, Inc.",All other firms,All other firms
+133,"Xerox State & Local Solutions, Inc.",All other firms,All other firms
+134,"Nationwide Biweekly Administration, Inc",All other firms,All other firms
+135,"CL Holdings, LLC",All other firms,All other firms
+136,MoneyGram,All other firms,All other firms
+137,"Northland Group, Inc.",All other firms,All other firms
+138,State Street Bank,All other firms,All other firms
+139,"Dynamic Recovery Solutions, LLC",All other firms,All other firms
+140,"Financial Credit Service, Inc.",All other firms,All other firms
+141,ACE Cash Express Inc.,All other firms,All other firms
+142,Allied Interstate LLC,All other firms,All other firms
+143,ERC,All other firms,All other firms
+144,"Select Portfolio Servicing, Inc",All other firms,All other firms
+145,"URS Holding, LLC",All other firms,All other firms
+146,Specialized Loan Servicing LLC,All other firms,All other firms
+147,"Fidelity National Financial, Inc",All other firms,All other firms
+148,Quicken Loans,All other firms,All other firms
+149,Credit Plus Inc,All other firms,All other firms
+150,"Pressler & Pressler, LLP",All other firms,All other firms
+151,LexisNexis,All other firms,All other firms
+152,"Weltman, Weinberg & Reis",All other firms,All other firms
+153,"Enova International, Inc.",All other firms,All other firms
+154,"First National Collection Bureau, Inc.",All other firms,All other firms
+155,"JH Portfolio Debt Equities, LLC",All other firms,All other firms
+156,"Risecredit, LLC",All other firms,All other firms
+157,"Echelon Financial, Inc.",All other firms,All other firms
+158,Toyota Motor Credit Corporation,All other firms,All other firms
+159,"CashCall, Inc.",All other firms,All other firms
+160,Global Client Solutions,All other firms,All other firms
+161,"Jim Bottin Enterprises, Inc",All other firms,All other firms
+162,"Automatic Data Processing, Inc.",All other firms,All other firms
+163,"Seterus, Inc.",All other firms,All other firms
+164,FDIC,All other firms,All other firms
+165,Ford Motor Credit Company,All other firms,All other firms
+166,Cathay Bank,All other firms,All other firms
+167,Tidewater Finance Company,All other firms,All other firms
+168,Credit Card Receivables Fund Incorporated,All other firms,All other firms
+169,"Frederick J. Hanna & Associates, P.C. (closed)",All other firms,All other firms
+170,Delbert Services,All other firms,All other firms
+171,"Capital Management Services, LP",All other firms,All other firms
+172,GC Services Limited Partnership,All other firms,All other firms
+173,RJM Acquisitions LLC (Closed),All other firms,All other firms
+174,PACIFIC WESTERN BANK,All other firms,All other firms
+175,Signature Bank (NY),All other firms,All other firms
+176,"Ingo Money, Inc.",All other firms,All other firms
+177,AES/PHEAA,All other firms,All other firms
+178,Western Alliance Bancorporation,All other firms,All other firms
+179,"Marlette Funding, LLC",All other firms,All other firms
+180,"PennyMac Loan Services, LLC",All other firms,All other firms
+181,CNG Financial Corporation,All other firms,All other firms
+182,Heartland Payment Systems,All other firms,All other firms
+183,First Advantage Corporation,All other firms,All other firms
+184,Xoom,All other firms,All other firms
+185,Bank of China USA,All other firms,All other firms
+186,"Bayview Loan Servicing, LLC",All other firms,All other firms
+187,"Community Choice Financial, Inc.",All other firms,All other firms
+188,AllianceOne Recievables Management,All other firms,All other firms
+189,Chemical Financial Corporation,All other firms,All other firms
+190,Factual Data,All other firms,All other firms
+191,Innovis,All other firms,All other firms
+192,Transworld Systems Inc.,All other firms,All other firms
+193,Lending Club Corporation,All other firms,All other firms
+194,"Machol & Johannes, LLC",All other firms,All other firms
+195,Speedy Cash Holdings,All other firms,All other firms
+196,Receivables Performance Management LLC,All other firms,All other firms
+197,Radius Global Solutions LLC,All other firms,All other firms
+198,Clarity Services,All other firms,All other firms
+199,Regional Management Corp.,All other firms,All other firms
+200,"Law Office of Michael J. Scott, PC",All other firms,All other firms
+201,"MNE Services, Inc",All other firms,All other firms
+202,"Blitt and Gaines, P.C.",All other firms,All other firms
+203,BMW Financial Services,All other firms,All other firms
+204,OpenRoad Lending,All other firms,All other firms
+205,Credit Acceptance Corporation,All other firms,All other firms
+206,"Praxis Financial Solutions, Incorporated",All other firms,All other firms
+207,PHH Mortgage,All other firms,All other firms
+208,"Servis One, Inc.",All other firms,All other firms
+209,First American Financial Corporation,All other firms,All other firms
+210,FMS Inc.,All other firms,All other firms
+211,"Duvera Billing Services, LLC",All other firms,All other firms
+212,The PrivateBank and Trust Company,All other firms,All other firms
+213,Alpha Recovery Corp,All other firms,All other firms
+214,"Altisource Portfolio Solutions, S.à r.l.",All other firms,All other firms
+215,Affiliates Management Company,All other firms,All other firms
+216,Forster & Garbus LLP,All other firms,All other firms
+217,Flurish Inc.,All other firms,All other firms
+218,"FirstSource Advantage, LLC",All other firms,All other firms
+219,"Monarch Recovery Holdings, Inc.",All other firms,All other firms
+220,Tate and Kirlin Assoc,All other firms,All other firms
+221,"Phillips & Cohen Associates, Ltd.",All other firms,All other firms
+222,"Client Services, Inc.",All other firms,All other firms
+223,MidFirst Bank,All other firms,All other firms
+224,"Investment Retrievers, Inc.",All other firms,All other firms
+225,"ARS National Services, Inc.",All other firms,All other firms
+226,"NCC Business Services, Inc.",All other firms,All other firms
+227,Gryphon Corp,All other firms,All other firms
+228,"Halsted Financial Services, LLC.",All other firms,All other firms
+229,World Acceptance Corporation,All other firms,All other firms
+230,"World Recovery Service, LLC",All other firms,All other firms
+231,"ZENCO COLLECTION, LLC",All other firms,All other firms
+232,Ria Financial,All other firms,All other firms
+233,"Platinum Holdings Group, LLC",All other firms,All other firms
+234,"HireRight Solutions, Inc.",All other firms,All other firms
+235,"Suttell, Hammer & White, P.S",All other firms,All other firms
+236,"Fenton & McGarvey Law Firm, P.S.C.",All other firms,All other firms
+237,Hyundai Capital America,All other firms,All other firms
+238,"Pinnacle Credit Services, LLC",All other firms,All other firms
+239,"D&A Services, LLC",All other firms,All other firms
+240,Second Round Limited Partnership,All other firms,All other firms
+241,"Law Offices Howard Lee Schiff, P.C.",All other firms,All other firms
+242,Loan Care,All other firms,All other firms
+243,"CrossCheck, Inc.",All other firms,All other firms
+244,"Global Payments Check Services, Inc.",All other firms,All other firms
+245,American Honda Finance Corporation,All other firms,All other firms
+246,Nissan Motor Acceptance Corporation,All other firms,All other firms
+247,"Troy Capital, LLC",All other firms,All other firms
+248,Credit Corp Solutions Inc.,All other firms,All other firms
+249,Global Credit & Collection Corporation,All other firms,All other firms
+250,"Glasser and Glasser, PLC",All other firms,All other firms
+251,"LTD Financial Services, L.P.",All other firms,All other firms
+252,LHR Inc.,All other firms,All other firms
+253,"Sacor Financial, Inc",All other firms,All other firms
+254,SVB Financial Group,All other firms,All other firms
+255,Oportun Financial Corporation,All other firms,All other firms
+256,"SIMM Associates, Inc.",All other firms,All other firms
+257,"ECMC Group, Inc.",All other firms,All other firms
+258,"Blatt, Hasenmiller, Leibsker & Moore, LLC",All other firms,All other firms
+259,BFS Capital Inc.,All other firms,All other firms
+260,"Remitly, Inc.",All other firms,All other firms
+261,Kirkland Asset Management LLC,All other firms,All other firms
+262,Residential Credit Solutions,All other firms,All other firms
+263,Kirschenbaum & Phillips P.C,All other firms,All other firms
+264,"I.C. System, Inc.",All other firms,All other firms
+265,"Incomm Holdings, Inc.",All other firms,All other firms
+266,"Legal Prevention Services, LLC.",All other firms,All other firms
+267,Hunt & Henriques,All other firms,All other firms
+268,"Harley-Davidson Financial Services, Inc.",All other firms,All other firms
+269,"Great Western Bancorp, Inc.",All other firms,All other firms
+270,"Rubin & Rothman, LLC",All other firms,All other firms
+271,CarFinance Capital LLC,All other firms,All other firms
+272,"Capital Alliance Financial, LLC",All other firms,All other firms
+273,"SCA Collections, Inc.",All other firms,All other firms
+274,"Caliber Home Loans, Inc",All other firms,All other firms
+275,"SKO Brenner American, Inc.",All other firms,All other firms
+276,CARD Corporation,All other firms,All other firms
+277,CAC Financial Corp,All other firms,All other firms
+278,Dovenmuehle Mortgage Inc.,All other firms,All other firms
+279,"Diversified Consultants, Inc.",All other firms,All other firms
+280,"Scott Fetzer Financial Group, Inc.",All other firms,All other firms
+281,"Daniels Norelli Scully & Cecere, P.C.",All other firms,All other firms
+282,"Receivables Management Partners, LLC",All other firms,All other firms
+283,"Mobiloans, LLC",All other firms,All other firms
+284,"Monterey Financial Services, Inc.",All other firms,All other firms
+285,Penn Credit Corporation,All other firms,All other firms
+286,Patenaude & Felix APC,All other firms,All other firms
+287,"N.A.R., Inc.",All other firms,All other firms
+288,"National Check Bureau, Inc.",All other firms,All other firms
+289,P&L Acquisitions LLC,All other firms,All other firms
+290,"National Credit Systems,Inc.",All other firms,All other firms
+291,"One Technologies, LP",All other firms,All other firms
+292,Oliphant Financial Corporation,All other firms,All other firms
+293,"Selip & Stylianou, LLP",All other firms,All other firms
+294,Consumer Portfolio Services,All other firms,All other firms
+295,"Contract Callers, Inc.",All other firms,All other firms
+296,Convergys,All other firms,All other firms
+297,Couch Conville & Blitt LLC,All other firms,All other firms
+298,Credit Bureau of Napa,All other firms,All other firms
+299,"Credit Technologies, Inc.",All other firms,All other firms
+300,"Crown Asset Management, LLC",All other firms,All other firms
+301,"New Century Financial Services, Inc.",All other firms,All other firms
+302,New American Funding,All other firms,All other firms
+303,"Neuheisel Law Firm, P.C.",All other firms,All other firms
+304,Nationwide Acceptance LLC,All other firms,All other firms
+305,"ONLINE Information Services, Inc.",All other firms,All other firms
+306,"Legal Recovery Law Offices, Inc",All other firms,All other firms
+307,Real Time Resolutions,All other firms,All other firms
+308,"Liberty Holdings, LLC",All other firms,All other firms
+309,LoanDepot,All other firms,All other firms
+310,"Raymond James Bank, N. A.",All other firms,All other firms
+311,Logan View LLC,All other firms,All other firms
+312,"Love, Beal & Nixon, P.C.",All other firms,All other firms
+313,"Bliksum, LLC",All other firms,All other firms
+314,Bonneville Billing and Collections,All other firms,All other firms
+315,"Brock & Scott, PLLC",All other firms,All other firms
+316,Midwest Recovery Systems,All other firms,All other firms
+317,Primary Financial Services L.L.C.,All other firms,All other firms
+318,"Prepaid Ventures, LTD",All other firms,All other firms
+319,"Mariner Finance, LLC",All other firms,All other firms
+320,Premium Credit Bureau,All other firms,All other firms
+321,"Preferred Credit, Inc.",All other firms,All other firms
+322,"Porsche Financial Services, Inc.",All other firms,All other firms
+323,"Mercantile Adjustment Bureau, LLC",All other firms,All other firms
+324,Mercedes-Benz Financial Services,All other firms,All other firms
+325,"Planet Home Lending, LLC",All other firms,All other firms
+326,Messerli & Kramer P.A.,All other firms,All other firms
+327,MidCountry Financial Corp.,All other firms,All other firms
+328,"MIB Group, Inc.",All other firms,All other firms
+329,"Sterling Infosystems, Inc.",All other firms,All other firms
+330,Stillman Law Office,All other firms,All other firms
+331,Alliant Capital Management LLC,All other firms,All other firms
+332,"Cogent Road, Inc.",All other firms,All other firms
+333,"Coinbase, Inc.",All other firms,All other firms
+334,Federated Capital Corporation,All other firms,All other firms
+335,"Amsher Collection Services, Inc.",All other firms,All other firms
+336,"FactorTrust, Inc.",All other firms,All other firms
+337,Exeter Finance Corp,All other firms,All other firms
+338,"Vital Solutions, Inc.",All other firms,All other firms
+339,"Asset Recovery Solutions, LLC",All other firms,All other firms
+340,"Stenger & Stenger, P.C",All other firms,All other firms
+341,"Walter Lee & Associates, LLC",All other firms,All other firms
+342,"Eltman Law, P.C.",All other firms,All other firms
+343,Aqua Finance Inc,All other firms,All other firms
+344,"Eastern Account Systems of Connecticut, Inc.",All other firms,All other firms
+345,Avant Credit Corporation,All other firms,All other firms
+346,"Westlake Services, LLC",All other firms,All other firms
+347,Tenet HealthCare Corporation,All other firms,All other firms
+348,Zwicker & Associates,All other firms,All other firms
+349,"The Best Service Co.,Inc",All other firms,All other firms
+350,"Carrington Mortgage Holdings, LLC.",All other firms,All other firms
+351,"The CMI Group, Inc.",All other firms,All other firms
+352,"The CBE Group, Inc.",All other firms,All other firms
+353,"Asta Funding, Inc",All other firms,All other firms
+354,"Shellpoint Partners, LLC",All other firms,All other firms
+355,Solidus Group LLC.,All other firms,All other firms
+356,Fulton Friedman & Gullace LLP,All other firms,All other firms
+357,Alorica Inc.,All other firms,All other firms
+358,"Trident Asset Management, L.L.C.",All other firms,All other firms
+359,"GCFS, Inc.",All other firms,All other firms
+360,US Gold Cards Inc,All other firms,All other firms
+361,Golden 1 Credit Union,All other firms,All other firms
+362,"Allgate Financial, LLC",All other firms,All other firms
+363,Genworth Financial,All other firms,All other firms
+364,"United Debt Holdings, LLC",All other firms,All other firms
+365,"American Financial Resources, Inc.",All other firms,All other firms
+366,"Account Discovery Systems, LLC",All other firms,All other firms
+367,"Thomas, King & Associates",All other firms,All other firms
+368,"Acceptance Rentals, Inc.",All other firms,All other firms
+369,"Aargon Agency, Inc.",All other firms,All other firms
+370,"ATG Credit, LLC",All other firms,All other firms
+371,Trans-Fast Remittance LLC,All other firms,All other firms
+372,"Thomas Kerns McKnight, LLP",All other firms,All other firms
+373,"Pinnacle Recovery, Inc.",All other firms,All other firms
+374,ARM WNY LLC,All other firms,All other firms
+375,"AR Resources, Inc.",All other firms,All other firms
+376,The Moore Law Group,All other firms,All other firms
+377,"Plastyc, Inc.",All other firms,All other firms
+378,Weinman Acquisition Group,All other firms,All other firms
+379,The McCue Mortgage Company,All other firms,All other firms
+380,Plaza Home Mortgage,All other firms,All other firms
+381,Polaris Home Funding Corp,All other firms,All other firms
+382,The Law Office of John P. Frye P.C.,All other firms,All other firms
+383,"Weinstein & Riley, P.S.",All other firms,All other firms
+384,"Neighborhood Assistance Corporation of America (""NACA"")",All other firms,All other firms
+385,Premier Recovery Group,All other firms,All other firms
+386,The Law Firm of Allan C. Smith,All other firms,All other firms
+387,Network Capital Funding Corporation,All other firms,All other firms
+388,Nelson Cruz & Associates LLC,All other firms,All other firms
+389,"Coast Professional, Inc.",All other firms,All other firms
+390,"Northstar Location Services, LLC",All other firms,All other firms
+391,Novea Portfolio Management LLC,All other firms,All other firms
+392,Allied Data Corporation,All other firms,All other firms
+393,Allied Credit Consultants,All other firms,All other firms
+394,"Allied Fidelity Services, LLC",All other firms,All other firms
+395,"Omni Financial Group, Inc",All other firms,All other firms
+396,"Openonline, LLC",All other firms,All other firms
+397,"Operating Partners Co., LLC",All other firms,All other firms
+398,"Alliance Financial Resources, LLC",All other firms,All other firms
+399,"Optio Solutions, LLC",All other firms,All other firms
+400,Oracle Financial Group LLC.,All other firms,All other firms
+401,"Orions Management Group, LLC",All other firms,All other firms
+402,Northeast Collection Bureau,All other firms,All other firms
+403,The Star Financial,All other firms,All other firms
+404,"P&B Capital Group, LLC",All other firms,All other firms
+405,"Prestige Financial Services, Inc.",All other firms,All other firms
+406,"AmeriHome Mortgage Company, LLC",All other firms,All other firms
+407,Alegria Auto Sales,All other firms,All other firms
+408,"Afni, Inc.",All other firms,All other firms
+409,"Pacific Union Financial, LLC",All other firms,All other firms
+410,"Admin Recovery, LLC",All other firms,All other firms
+411,"Paramount Recovery Systems, L.P.",All other firms,All other firms
+412,"Adir International, LLC",All other firms,All other firms
+413,Ad Astra Recovery Services Inc,All other firms,All other firms
+414,NorthStar Technologies,All other firms,All other firms
+415,"Peroutka, Miller, Klima & Peters, P.A.",All other firms,All other firms
+416,"Acquired Assets, Ltd.",All other firms,All other firms
+417,"Persolve, LLC - Legal - Series 2",All other firms,All other firms
+418,"Oxford Law, LLC",All other firms,All other firms
+419,Amerisave,All other firms,All other firms
+420,Residential Home Funding Corp,All other firms,All other firms
+421,Residential Ttitle & Escrow Co,All other firms,All other firms
+422,Revenue Recovery Corporation,All other firms,All other firms
+423,Reverse Mortgage Solutions,All other firms,All other firms
+424,Sunrise Credit Services Inc.,All other firms,All other firms
+425,"Strategic Alliances, Inc.",All other firms,All other firms
+426,Riverwalk Financial Corporation,All other firms,All other firms
+427,"Robert W. Warner & Associates, P.C.",All other firms,All other firms
+428,Rossman & Co & PCB,All other firms,All other firms
+429,Round Point Mortgage,All other firms,All other firms
+430,Stern & Stern. P.C.,All other firms,All other firms
+431,Round Two Recovery,All other firms,All other firms
+432,"Rozlin Financial Group, Inc.",All other firms,All other firms
+433,"Square One Financial, LLC",All other firms,All other firms
+434,Pulte Mortgage,All other firms,All other firms
+435,"Sharinn & Lipshie, P.C.",All other firms,All other firms
+436,"Sessoms & Rogers, P.A.",All other firms,All other firms
+437,Servatus Corporation,All other firms,All other firms
+438,"Sentry Credit, Inc.",All other firms,All other firms
+439,"Semper Home Loans, Inc.",All other firms,All other firms
+440,Security Finance,All other firms,All other firms
+441,"Skrill USA, Inc.",All other firms,All other firms
+442,"Russell W Richardson, Attorney at Law",All other firms,All other firms
+443,"Social Finance, Inc.",All other firms,All other firms
+444,"Southeast Mortgage of Georgia, Inc.",All other firms,All other firms
+445,Southern Management Corp,All other firms,All other firms
+446,Southern Management Systems Inc.,All other firms,All other firms
+447,SERVICELINK LOSS MITIGATION SERVICES,All other firms,All other firms
+448,Southern Star Automotive Inc.,All other firms,All other firms
+449,"Southwest Credit Systems, L.P.",All other firms,All other firms
+450,"Special Financing Company, LLC",All other firms,All other firms
+451,Smith Debnam Narron Drake Saintsing & Myers LLP,All other firms,All other firms
+452,"RHF Commercial Capital, LLC",All other firms,All other firms
+453,Tammac Holdings,All other firms,All other firms
+454,"Tenaglia & Hunt, PA",All other firms,All other firms
+455,"RGS Financial, Inc.",All other firms,All other firms
+456,"RFNA, LP",All other firms,All other firms
+457,"R.M. Galicia, Inc.",All other firms,All other firms
+458,Tesani Management Inc,All other firms,All other firms
+459,Amscot Corporation,All other firms,All other firms
+460,"Protas, Spivok & Collins, LLC",All other firms,All other firms
+461,"Prosper Marketplace, Inc.",All other firms,All other firms
+462,"Progressive Financial Services, Inc.",All other firms,All other firms
+463,"Professional Finance Company, Inc.",All other firms,All other firms
+464,"Professional Bureau of Collections of Maryland, Inc.",All other firms,All other firms
+465,"Prime Mortgage Lending, Inc.",All other firms,All other firms
+466,Primary Residential Mortgage,All other firms,All other firms
+467,"The Bureaus, Inc.",All other firms,All other firms
+468,"Puerto Rico Consumer Debt Management Co., Inc.",All other firms,All other firms
+469,"ResidentCollect, Inc.",All other firms,All other firms
+470,"Andreu, Palma & Andreu, PL",All other firms,All other firms
+471,"Apple Law Group, Inc.",All other firms,All other firms
+472,"Regional Acquisition Group, Inc.",All other firms,All other firms
+473,American Title Corp,All other firms,All other firms
+474,Arbor Residential Mortgage LLC,All other firms,All other firms
+475,"Recovery Partners, LLC",All other firms,All other firms
+476,"RSH & Associates, LLC",All other firms,All other firms
+477,"Asset Management Professionals, LLC",All other firms,All other firms
+478,Receivables Management Corporation,All other firms,All other firms
+479,"Associated Credit Services, Inc.",All other firms,All other firms
+480,"Razor Capital, LLC",All other firms,All other firms
+481,"Atlantic Credit & Finance, Inc.",All other firms,All other firms
+482,Automobile Acceptance Corporation,All other firms,All other firms
+483,"TDF Financial Services, Inc",All other firms,All other firms
+484,"Rausch, Sturm, Israel, Enerson & Hornik, LLC",All other firms,All other firms
+485,Argon Credit,All other firms,All other firms
+486,"First American Mitigators, PLLC.",All other firms,All other firms
+487,"Finkelstein, Kern, Steinberg & Cunningham, PC",All other firms,All other firms
+488,Financial Business and Consumer Solutions.,All other firms,All other firms
+489,Finance Store Inc.,All other firms,All other firms
+490,Fedloan Help,All other firms,All other firms
+491,Federal Reserve,All other firms,All other firms
+492,"Fay Servicing, LLC",All other firms,All other firms
+493,Fairway Independent Mortgage Corporation,All other firms,All other firms
+494,FRIC HOLDING CORPORATION,All other firms,All other firms
+495,"FMA Alliance, Ltd.",All other firms,All other firms
+496,ACS Education Services,All other firms,All other firms
+497,"Express Recovery Services, Inc.",All other firms,All other firms
+498,"Evans Law Associates, P.C.",All other firms,All other firms
+499,"Equity National Title and Closing Services, Inc.",All other firms,All other firms
+500,Equitable Acceptance Corporation,All other firms,All other firms
+501,"Enhanced Acquisitions, LLC",All other firms,All other firms
+502,"Emmett L. Goodman, Jr., LLC",All other firms,All other firms
+503,Element Global Services,All other firms,All other firms
+504,"EOS Holdings, Inc.",All other firms,All other firms
+505,"EMCC Holdings, LLC",All other firms,All other firms
+506,"Dynamic Recovery Services, Inc.",All other firms,All other firms
+507,FCI Lender Services Inc.,All other firms,All other firms
+508,Diverse Financial Enterprises,All other firms,All other firms
+509,"Denovus Corporation, Ltd.",All other firms,All other firms
+510,"Dennis Dillon Auto Park and Truck Center, Inc.,",All other firms,All other firms
+511,Deca Financial Services LLC (Closed),All other firms,All other firms
+512,"Data and Contact Management Solutions, LLC",All other firms,All other firms
+513,"Data Search NY, Inc.",All other firms,All other firms
+514,Data Check of America LLC,All other firms,All other firms
+515,DFC Global Corp,All other firms,All other firms
+516,Cumulus Funding LLC,All other firms,All other firms
+517,Global Tel*Link Corporation,All other firms,All other firms
+518,"First Community Mortgage, Inc.",All other firms,All other firms
+519,Genesis Lending,All other firms,All other firms
+520,Gatestone & Co. International Inc.,All other firms,All other firms
+521,"GMA Investments, LLC",All other firms,All other firms
+522,"GAMACHE & MYERS, PC",All other firms,All other firms
+523,Freedom Mortgage,All other firms,All other firms
+524,"Focused Recovery Solutions, Inc.",All other firms,All other firms
+525,"First Step Group, LLC",All other firms,All other firms
+526,First Marblehead Education Resources,All other firms,All other firms
+527,"First Investors Financial Services Group, Inc.",All other firms,All other firms
+528,"First Financial Services, Inc.",All other firms,All other firms
+529,First Credit Services Inc.,All other firms,All other firms
+530,Genpact Limited,All other firms,All other firms
+531,"Veros Credit, LLC",All other firms,All other firms
+532,"Veldos, LLC",All other firms,All other firms
+533,Vargo & Janson PC,All other firms,All other firms
+534,Van Ru Credit Corporation,All other firms,All other firms
+535,"VW Credit, Inc",All other firms,All other firms
+536,Universal Fidelity LP,All other firms,All other firms
+537,United Student Aid (USA) Funds,All other firms,All other firms
+538,United Revenue Corporation,All other firms,All other firms
+539,United Guaranty,All other firms,All other firms
+540,"Unique Management Services, Inc",All other firms,All other firms
+541,"Dyck-O'Neal, Inc.",All other firms,All other firms
+542,Turning Point Solutions LLC,All other firms,All other firms
+543,"TruHome Solutions, LLC",All other firms,All other firms
+544,"Account Recovery Specialists, Inc.",All other firms,All other firms
+545,"American Internet Mortgage, Inc",All other firms,All other firms
+546,"American Financial Network, Inc.",All other firms,All other firms
+547,"American Credit Acceptance, LLC",All other firms,All other firms
+548,American Coradius International LLC,All other firms,All other firms
+549,AmeriNational Community Services,All other firms,All other firms
+550,"APPLE RECOVERY, LLC",All other firms,All other firms
+551,AMRON PROFESSIONAL SERVICES,All other firms,All other firms
+552,U.S. Auto Credit Corporation,All other firms,All other firms
+553,DriveTime,All other firms,All other firms
+554,"Citi Management Group, LLC",All other firms,All other firms
+555,"Cheek Law Offices, LLC",All other firms,All other firms
+556,"Check into Cash, Inc.",All other firms,All other firms
+557,Central Portfolio Control Inc.,All other firms,All other firms
+558,"Cedars Business Services, LLC",All other firms,All other firms
+559,Ceannate,All other firms,All other firms
+560,Castle Credit Co Holdings,All other firms,All other firms
+561,Castle & Cooke Mortgage,All other firms,All other firms
+562,"CarMax, Inc.",All other firms,All other firms
+563,Vion Holdco I LLC,All other firms,All other firms
+564,"Zakheim Law Group, P.A.",All other firms,All other firms
+565,Worth Finance Corporation,All other firms,All other firms
+566,Windham Professionals,All other firms,All other firms
+567,"Williams & Fudge, Inc",All other firms,All other firms
+568,Western-Shamrock Corporation,All other firms,All other firms
+569,Western Portfolio Assets,All other firms,All other firms
+570,"West Bay Acquisitions, LLC",All other firms,All other firms
+571,Clayton Holdings LLC,All other firms,All other firms
+572,City Worth Mortgage LLC,All other firms,All other firms
+573,ADR ARBITRATION SERVICES (Closed),All other firms,All other firms
+574,"WAKEFIELD & ASSOCIATES, INC.",All other firms,All other firms
+575,1st Franklin Financial Corporation,All other firms,All other firms
+576,NELSON AND KENNARD,All other firms,All other firms
+577,"NCB Management Services, Inc.",All other firms,All other firms
+578,Mullooly Jeffrey Rooney & Flynn,All other firms,All other firms
+579,Movement Mortgage,All other firms,All other firms
+580,"Moss Law Firm, P.C.",All other firms,All other firms
+581,"Money Transfer Systems, Inc.",All other firms,All other firms
+582,"Miller, Stark, Klein and Associates",All other firms,All other firms
+583,Mid-Atlantic Consumer Services,All other firms,All other firms
+584,"Meyer & Njus, P.A.",All other firms,All other firms
+585,"Meridian Financial Services, Inc.",All other firms,All other firms
+586,Diverse Funding Associates LLC,All other firms,All other firms
+587,"Mel S. Harris and Associates, LLC",All other firms,All other firms
+588,"Medical Society Business Services, Inc.",All other firms,All other firms
+589,Medical Business Bureau,All other firms,All other firms
+590,"Media Collections, Inc",All other firms,All other firms
+591,"McCullough Payne & Haan, LLC",All other firms,All other firms
+592,Mathew Aaron Holdings Inc.,All other firms,All other firms
+593,"Mark A. Kirkorsky, PC",All other firms,All other firms
+594,Marauder Corporation,All other firms,All other firms
+595,"Manhattan Beach Venture, LLC",All other firms,All other firms
+596,"Mandarich Law Group, LLP",All other firms,All other firms
+597,Mendelson Law Firm,All other firms,All other firms
+598,Nationwide Financial Group,All other firms,All other firms
+599,"Nationwide Debt Management Solutions, LLC",All other firms,All other firms
+600,Nations Recovery Center,All other firms,All other firms
+601,Nations Holding Company,All other firms,All other firms
+602,"National Recoveries, Inc.",All other firms,All other firms
+603,"Credit Systems International, Inc.",All other firms,All other firms
+604,Credit One LLC,All other firms,All other firms
+605,"Conville & Conville, PLLC",All other firms,All other firms
+606,Consumer Financial Services,All other firms,All other firms
+607,"Consumer Education Services, Inc.",All other firms,All other firms
+608,"National Credit Adjusters, LLC",All other firms,All other firms
+609,Consumer Asset Management (Texas),All other firms,All other firms
+610,Condor Capital Corp.,All other firms,All other firms
+611,"Concorde Land Title Services, Inc.",All other firms,All other firms
+612,ConServe,All other firms,All other firms
+613,"Commonwealth Financial Systems, Inc.",All other firms,All other firms
+614,"CommonBond, Inc.",All other firms,All other firms
+615,Commercial Recovery Systems,All other firms,All other firms
+616,Commercial Credit Counseling Services Inc.,All other firms,All other firms
+617,Collection Bureau Incorporated,All other firms,All other firms
+618,"Collectech Diversified, Inc.",All other firms,All other firms
+619,"National Enterprise Systems, Inc.",All other firms,All other firms
+620,"Consumer Defense Group, LLC",All other firms,All other firms
+621,"Integrity Solution Services, Inc.",All other firms,All other firms
+622,Immediate Credit Recovery,All other firms,All other firms
+623,Hometown Equity Mortgage,All other firms,All other firms
+624,Home Financing Center,All other firms,All other firms
+625,Hollis Cobb Associates,All other firms,All other firms
+626,"Henley, Lotterhos & Henley, PLLC",All other firms,All other firms
+627,Helm Associates,All other firms,All other firms
+628,"Hello Digit, Inc",All other firms,All other firms
+629,"Hayt Hayt & Landau, P.L. (FL)",All other firms,All other firms
+630,"Hameroff Law Group, P.C.",All other firms,All other firms
+631,"Malcolm S. Gerald and Associates, Inc.",All other firms,All other firms
+632,Greene & Cooper Collections LLC,All other firms,All other firms
+633,Great Lakes,All other firms,All other firms
+634,Grant & Weber,All other firms,All other firms
+635,"California Business Bureau, Inc.",All other firms,All other firms
+636,Caine & Weiner Co. Inc.,All other firms,All other firms
+637,"COLLECTION SERVICES OF ATHENS, INC.",All other firms,All other firms
+638,CIS Direct Lending,All other firms,All other firms
+639,"CHS, Inc.",All other firms,All other firms
+640,"CCS Financial Services, Inc.",All other firms,All other firms
+641,"Diversified Adjustment Service, Inc.",All other firms,All other firms
+642,HIGHLAND FINANCIAL SERVICES (Closed),All other firms,All other firms
+643,Main Street Personal Finance,All other firms,All other firms
+644,MTACC Inc.,All other firms,All other firms
+645,"MST Financial Services, L.L.C.",All other firms,All other firms
+646,"MFP, inc.",All other firms,All other firms
+647,"Lyons, Doughty & Veldhuis, P.C.",All other firms,All other firms
+648,"Lustig, Glaser & Wilson, P.C.",All other firms,All other firms
+649,"Bursey & Associates, P.C.",All other firms,All other firms
+650,"Buffaloe & Associates, PLC",All other firms,All other firms
+651,"Brightwater Capital, LLC",All other firms,All other firms
+652,Bridgecrest Acceptance Corporation,All other firms,All other firms
+653,"J J Marshall & Associates, Inc",All other firms,All other firms
+654,Blackrock Mitigation Group LLC,All other firms,All other firms
+655,Blackhawk Finance,All other firms,All other firms
+656,"Bankers Healthcare Group, LLC",All other firms,All other firms
+657,Lobel Financial Corporation,All other firms,All other firms
+658,"Linear Title & Closing, Ltd",All other firms,All other firms
+659,"Liberty Credit Services, Inc.",All other firms,All other firms
+660,"Lendmark Financial Services, LLC",All other firms,All other firms
+661,"Law Offices of Krista L. White & Associates, P.S.",All other firms,All other firms
+662,"Law Offices of Ed Overcash, LLC",All other firms,All other firms
+663,"Kramer & Frank, P.C.",All other firms,All other firms
+664,Kohn Law Firm S.C.,All other firms,All other firms
+665,"Bremer Bank, National Association",All other firms,All other firms

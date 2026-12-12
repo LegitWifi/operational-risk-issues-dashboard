@@ -1,0 +1,8 @@
+channel,complaints,late_routing_pct,avg_days_to_company
+Web,100396,3.9,1.9
+Referral,42852,8.8,4.7
+Phone,18214,5.2,3.4
+Postal mail,8923,10.5,5.2
+Fax,2033,12.6,5.8
+Email,110,20.9,7.2
+Unknown,1,0.0,0.0

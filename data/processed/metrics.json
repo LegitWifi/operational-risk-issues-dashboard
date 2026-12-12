@@ -1,0 +1,1410 @@
+{
+  "kpis": {
+    "complaints": 172529,
+    "first_date": "2011-12-01",
+    "last_date": "2017-04-10",
+    "firms": 665,
+    "sla_breach_pct": 1.83,
+    "dispute_pct": 20.6,
+    "relief_pct": 31.4,
+    "monetary_relief_pct": 20.8,
+    "late_routing_pct": 5.7,
+    "vulnerable_pct": 14.4
+  },
+  "themes": [
+    {
+      "risk_theme": "Account Lifecycle",
+      "complaints": 49658,
+      "share_pct": 28.8,
+      "dispute_pct": 21.5,
+      "sla_breach_pct": 2.3,
+      "monetary_relief_pct": 13.6,
+      "vulnerable_pct": 14.2
+    },
+    {
+      "risk_theme": "Payments & Transactions",
+      "complaints": 42197,
+      "share_pct": 24.5,
+      "dispute_pct": 19.7,
+      "sla_breach_pct": 2.28,
+      "monetary_relief_pct": 21.3,
+      "vulnerable_pct": 15.0
+    },
+    {
+      "risk_theme": "Billing & Fees",
+      "complaints": 40911,
+      "share_pct": 23.7,
+      "dispute_pct": 19.0,
+      "sla_breach_pct": 1.3,
+      "monetary_relief_pct": 35.3,
+      "vulnerable_pct": 14.2
+    },
+    {
+      "risk_theme": "Fraud & Security",
+      "complaints": 10630,
+      "share_pct": 6.2,
+      "dispute_pct": 19.4,
+      "sla_breach_pct": 1.8,
+      "monetary_relief_pct": 15.2,
+      "vulnerable_pct": 15.4
+    },
+    {
+      "risk_theme": "Other",
+      "complaints": 9144,
+      "share_pct": 5.3,
+      "dispute_pct": 23.8,
+      "sla_breach_pct": 1.08,
+      "monetary_relief_pct": 11.8,
+      "vulnerable_pct": 14.6
+    },
+    {
+      "risk_theme": "Sales & Marketing Conduct",
+      "complaints": 8790,
+      "share_pct": 5.1,
+      "dispute_pct": 24.9,
+      "sla_breach_pct": 1.13,
+      "monetary_relief_pct": 17.6,
+      "vulnerable_pct": 14.0
+    },
+    {
+      "risk_theme": "Collections & Hardship",
+      "complaints": 6045,
+      "share_pct": 3.5,
+      "dispute_pct": 21.9,
+      "sla_breach_pct": 1.29,
+      "monetary_relief_pct": 11.5,
+      "vulnerable_pct": 13.0
+    },
+    {
+      "risk_theme": "Customer Service",
+      "complaints": 3458,
+      "share_pct": 2.0,
+      "dispute_pct": 20.7,
+      "sla_breach_pct": 0.81,
+      "monetary_relief_pct": 17.8,
+      "vulnerable_pct": 17.0
+    },
+    {
+      "risk_theme": "Credit Reporting",
+      "complaints": 1696,
+      "share_pct": 1.0,
+      "dispute_pct": 24.5,
+      "sla_breach_pct": 1.47,
+      "monetary_relief_pct": 6.7,
+      "vulnerable_pct": 10.5
+    }
+  ],
+  "top_issues": [
+    {
+      "issue": "Account opening, closing, or management",
+      "risk_theme": "Account Lifecycle",
+      "complaints": 37349,
+      "dispute_pct": 20.9,
+      "share_pct": 21.6,
+      "cumulative_pct": 21.6,
+      "rank": 1
+    },
+    {
+      "issue": "Deposits and withdrawals",
+      "risk_theme": "Payments & Transactions",
+      "complaints": 22491,
+      "dispute_pct": 19.3,
+      "share_pct": 13.0,
+      "cumulative_pct": 34.7,
+      "rank": 2
+    },
+    {
+      "issue": "Billing disputes",
+      "risk_theme": "Billing & Fees",
+      "complaints": 14827,
+      "dispute_pct": 22.9,
+      "share_pct": 8.6,
+      "cumulative_pct": 43.3,
+      "rank": 3
+    },
+    {
+      "issue": "Problems caused by my funds being low",
+      "risk_theme": "Billing & Fees",
+      "complaints": 11688,
+      "dispute_pct": 15.9,
+      "share_pct": 6.8,
+      "cumulative_pct": 50.1,
+      "rank": 4
+    },
+    {
+      "issue": "Other",
+      "risk_theme": "Other",
+      "complaints": 9144,
+      "dispute_pct": 23.8,
+      "share_pct": 5.3,
+      "cumulative_pct": 55.4,
+      "rank": 5
+    },
+    {
+      "issue": "Identity theft / Fraud / Embezzlement",
+      "risk_theme": "Fraud & Security",
+      "complaints": 8330,
+      "dispute_pct": 19.7,
+      "share_pct": 4.8,
+      "cumulative_pct": 60.2,
+      "rank": 6
+    },
+    {
+      "issue": "Making/receiving payments, sending money",
+      "risk_theme": "Payments & Transactions",
+      "complaints": 7266,
+      "dispute_pct": 20.6,
+      "share_pct": 4.2,
+      "cumulative_pct": 64.4,
+      "rank": 7
+    },
+    {
+      "issue": "Closing/Cancelling account",
+      "risk_theme": "Account Lifecycle",
+      "complaints": 6291,
+      "dispute_pct": 22.5,
+      "share_pct": 3.6,
+      "cumulative_pct": 68.0,
+      "rank": 8
+    },
+    {
+      "issue": "Using a debit or ATM card",
+      "risk_theme": "Payments & Transactions",
+      "complaints": 6017,
+      "dispute_pct": 20.3,
+      "share_pct": 3.5,
+      "cumulative_pct": 71.5,
+      "rank": 9
+    },
+    {
+      "issue": "APR or interest rate",
+      "risk_theme": "Billing & Fees",
+      "complaints": 5463,
+      "dispute_pct": 20.1,
+      "share_pct": 3.2,
+      "cumulative_pct": 74.7,
+      "rank": 10
+    }
+  ],
+  "dispute_drivers": [
+    {
+      "issue": "Rewards",
+      "risk_theme": "Sales & Marketing Conduct",
+      "complaints": 2866,
+      "dispute_pct": 27.2,
+      "monetary_relief_pct": 16.3
+    },
+    {
+      "issue": "Credit line increase/decrease",
+      "risk_theme": "Account Lifecycle",
+      "complaints": 2146,
+      "dispute_pct": 26.3,
+      "monetary_relief_pct": 5.8
+    },
+    {
+      "issue": "Forbearance / Workout plans",
+      "risk_theme": "Collections & Hardship",
+      "complaints": 547,
+      "dispute_pct": 25.9,
+      "monetary_relief_pct": 11.7
+    },
+    {
+      "issue": "Credit reporting",
+      "risk_theme": "Credit Reporting",
+      "complaints": 1696,
+      "dispute_pct": 24.5,
+      "monetary_relief_pct": 6.7
+    },
+    {
+      "issue": "Credit card protection / Debt protection",
+      "risk_theme": "Sales & Marketing Conduct",
+      "complaints": 2689,
+      "dispute_pct": 23.8,
+      "monetary_relief_pct": 25.3
+    },
+    {
+      "issue": "Other",
+      "risk_theme": "Other",
+      "complaints": 9144,
+      "dispute_pct": 23.8,
+      "monetary_relief_pct": 11.8
+    },
+    {
+      "issue": "Credit determination",
+      "risk_theme": "Account Lifecycle",
+      "complaints": 3013,
+      "dispute_pct": 23.6,
+      "monetary_relief_pct": 2.4
+    },
+    {
+      "issue": "Collection debt dispute",
+      "risk_theme": "Collections & Hardship",
+      "complaints": 901,
+      "dispute_pct": 23.5,
+      "monetary_relief_pct": 12.5
+    }
+  ],
+  "vulnerable": [
+    {
+      "segment": "Older American or Servicemember",
+      "complaints": 24890,
+      "dispute_pct": 21.5,
+      "monetary_relief_pct": 19.8,
+      "collections_share_pct": 3.2
+    },
+    {
+      "segment": "Other customers",
+      "complaints": 147639,
+      "dispute_pct": 20.5,
+      "monetary_relief_pct": 21.0,
+      "collections_share_pct": 3.6
+    }
+  ],
+  "responses": [
+    {
+      "response": "Closed with explanation",
+      "complaints": 108080,
+      "share_pct": 62.6,
+      "dispute_pct": 25.0
+    },
+    {
+      "response": "Closed with monetary relief",
+      "complaints": 35859,
+      "share_pct": 20.8,
+      "dispute_pct": 10.4
+    },
+    {
+      "response": "Closed with non-monetary relief",
+      "complaints": 14520,
+      "share_pct": 8.4,
+      "dispute_pct": 12.9
+    },
+    {
+      "response": "Closed without relief",
+      "complaints": 6286,
+      "share_pct": 3.6,
+      "dispute_pct": 25.0
+    },
+    {
+      "response": "Closed with relief",
+      "complaints": 3739,
+      "share_pct": 2.2,
+      "dispute_pct": 12.1
+    },
+    {
+      "response": "Closed",
+      "complaints": 3025,
+      "share_pct": 1.8,
+      "dispute_pct": 25.0
+    },
+    {
+      "response": "In progress",
+      "complaints": 788,
+      "share_pct": 0.5,
+      "dispute_pct": NaN
+    },
+    {
+      "response": "Untimely response",
+      "complaints": 232,
+      "share_pct": 0.1,
+      "dispute_pct": NaN
+    }
+  ],
+  "channels": [
+    {
+      "channel": "Web",
+      "complaints": 100396,
+      "late_routing_pct": 3.9,
+      "avg_days_to_company": 1.9
+    },
+    {
+      "channel": "Referral",
+      "complaints": 42852,
+      "late_routing_pct": 8.8,
+      "avg_days_to_company": 4.7
+    },
+    {
+      "channel": "Phone",
+      "complaints": 18214,
+      "late_routing_pct": 5.2,
+      "avg_days_to_company": 3.4
+    },
+    {
+      "channel": "Postal mail",
+      "complaints": 8923,
+      "late_routing_pct": 10.5,
+      "avg_days_to_company": 5.2
+    },
+    {
+      "channel": "Fax",
+      "complaints": 2033,
+      "late_routing_pct": 12.6,
+      "avg_days_to_company": 5.8
+    },
+    {
+      "channel": "Email",
+      "complaints": 110,
+      "late_routing_pct": 20.9,
+      "avg_days_to_company": 7.2
+    },
+    {
+      "channel": "Unknown",
+      "complaints": 1,
+      "late_routing_pct": 0.0,
+      "avg_days_to_company": 0.0
+    }
+  ],
+  "sla_concentration": [
+    {
+      "company": "Wells Fargo & Company",
+      "complaints": 17112,
+      "untimely": 1804,
+      "sla_breach_pct": 10.54,
+      "share_of_all_breaches_pct": 57.2,
+      "cumulative_pct": 57.2
+    },
+    {
+      "company": "Bank of America",
+      "complaints": 22674,
+      "untimely": 371,
+      "sla_breach_pct": 1.64,
+      "share_of_all_breaches_pct": 11.8,
+      "cumulative_pct": 69.0
+    },
+    {
+      "company": "Citibank",
+      "complaints": 20945,
+      "untimely": 128,
+      "sla_breach_pct": 0.61,
+      "share_of_all_breaches_pct": 4.1,
+      "cumulative_pct": 73.0
+    },
+    {
+      "company": "Regions Financial Corporation",
+      "complaints": 2033,
+      "untimely": 74,
+      "sla_breach_pct": 3.64,
+      "share_of_all_breaches_pct": 2.3,
+      "cumulative_pct": 75.4
+    },
+    {
+      "company": "JPMorgan Chase & Co.",
+      "complaints": 19872,
+      "untimely": 54,
+      "sla_breach_pct": 0.27,
+      "share_of_all_breaches_pct": 1.7,
+      "cumulative_pct": 77.1
+    },
+    {
+      "company": "Capital One",
+      "complaints": 15151,
+      "untimely": 45,
+      "sla_breach_pct": 0.3,
+      "share_of_all_breaches_pct": 1.4,
+      "cumulative_pct": 78.5
+    },
+    {
+      "company": "USAA Savings",
+      "complaints": 2291,
+      "untimely": 45,
+      "sla_breach_pct": 1.96,
+      "share_of_all_breaches_pct": 1.4,
+      "cumulative_pct": 80.0
+    },
+    {
+      "company": "PNC Bank N.A.",
+      "complaints": 3910,
+      "untimely": 36,
+      "sla_breach_pct": 0.92,
+      "share_of_all_breaches_pct": 1.1,
+      "cumulative_pct": 81.1
+    },
+    {
+      "company": "IMC Capital, LLC",
+      "complaints": 38,
+      "untimely": 34,
+      "sla_breach_pct": 89.47,
+      "share_of_all_breaches_pct": 1.1,
+      "cumulative_pct": 82.2
+    },
+    {
+      "company": "Bank of the West",
+      "complaints": 493,
+      "untimely": 32,
+      "sla_breach_pct": 6.49,
+      "share_of_all_breaches_pct": 1.0,
+      "cumulative_pct": 83.2
+    }
+  ],
+  "monthly": [
+    {
+      "year_month": "2012-03",
+      "complaints": 2574,
+      "dispute_flag_coverage_pct": 99.0,
+      "dispute_pct": 19.7,
+      "sla_breach_pct": 2.91,
+      "mom_change_pct": NaN,
+      "rolling_3m_avg": 2574.0
+    },
+    {
+      "year_month": "2012-04",
+      "complaints": 2429,
+      "dispute_flag_coverage_pct": 99.3,
+      "dispute_pct": 21.6,
+      "sla_breach_pct": 4.16,
+      "mom_change_pct": -5.6,
+      "rolling_3m_avg": 2502.0
+    },
+    {
+      "year_month": "2012-05",
+      "complaints": 3137,
+      "dispute_flag_coverage_pct": 99.4,
+      "dispute_pct": 20.3,
+      "sla_breach_pct": 5.1,
+      "mom_change_pct": 29.1,
+      "rolling_3m_avg": 2713.0
+    },
+    {
+      "year_month": "2012-06",
+      "complaints": 3094,
+      "dispute_flag_coverage_pct": 99.6,
+      "dispute_pct": 21.1,
+      "sla_breach_pct": 1.23,
+      "mom_change_pct": -1.4,
+      "rolling_3m_avg": 2887.0
+    },
+    {
+      "year_month": "2012-07",
+      "complaints": 2805,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 23.1,
+      "sla_breach_pct": 0.89,
+      "mom_change_pct": -9.3,
+      "rolling_3m_avg": 3012.0
+    },
+    {
+      "year_month": "2012-08",
+      "complaints": 2543,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 21.9,
+      "sla_breach_pct": 1.57,
+      "mom_change_pct": -9.3,
+      "rolling_3m_avg": 2814.0
+    },
+    {
+      "year_month": "2012-09",
+      "complaints": 2081,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 21.0,
+      "sla_breach_pct": 0.86,
+      "mom_change_pct": -18.2,
+      "rolling_3m_avg": 2476.0
+    },
+    {
+      "year_month": "2012-10",
+      "complaints": 2565,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 20.7,
+      "sla_breach_pct": 0.97,
+      "mom_change_pct": 23.3,
+      "rolling_3m_avg": 2396.0
+    },
+    {
+      "year_month": "2012-11",
+      "complaints": 2026,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 18.3,
+      "sla_breach_pct": 1.09,
+      "mom_change_pct": -21.0,
+      "rolling_3m_avg": 2224.0
+    },
+    {
+      "year_month": "2012-12",
+      "complaints": 1946,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 18.5,
+      "sla_breach_pct": 2.11,
+      "mom_change_pct": -3.9,
+      "rolling_3m_avg": 2179.0
+    },
+    {
+      "year_month": "2013-01",
+      "complaints": 2394,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 18.9,
+      "sla_breach_pct": 0.25,
+      "mom_change_pct": 23.0,
+      "rolling_3m_avg": 2122.0
+    },
+    {
+      "year_month": "2013-02",
+      "complaints": 2220,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 18.4,
+      "sla_breach_pct": 0.54,
+      "mom_change_pct": -7.3,
+      "rolling_3m_avg": 2187.0
+    },
+    {
+      "year_month": "2013-03",
+      "complaints": 2501,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 18.6,
+      "sla_breach_pct": 0.36,
+      "mom_change_pct": 12.7,
+      "rolling_3m_avg": 2372.0
+    },
+    {
+      "year_month": "2013-04",
+      "complaints": 2221,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 18.8,
+      "sla_breach_pct": 0.5,
+      "mom_change_pct": -11.2,
+      "rolling_3m_avg": 2314.0
+    },
+    {
+      "year_month": "2013-05",
+      "complaints": 2093,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 20.5,
+      "sla_breach_pct": 0.76,
+      "mom_change_pct": -5.8,
+      "rolling_3m_avg": 2272.0
+    },
+    {
+      "year_month": "2013-06",
+      "complaints": 2073,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 23.2,
+      "sla_breach_pct": 0.24,
+      "mom_change_pct": -1.0,
+      "rolling_3m_avg": 2129.0
+    },
+    {
+      "year_month": "2013-07",
+      "complaints": 2217,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 23.6,
+      "sla_breach_pct": 0.36,
+      "mom_change_pct": 6.9,
+      "rolling_3m_avg": 2128.0
+    },
+    {
+      "year_month": "2013-08",
+      "complaints": 2196,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 21.6,
+      "sla_breach_pct": 0.46,
+      "mom_change_pct": -0.9,
+      "rolling_3m_avg": 2162.0
+    },
+    {
+      "year_month": "2013-09",
+      "complaints": 2214,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 19.2,
+      "sla_breach_pct": 0.36,
+      "mom_change_pct": 0.8,
+      "rolling_3m_avg": 2209.0
+    },
+    {
+      "year_month": "2013-10",
+      "complaints": 2288,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 22.0,
+      "sla_breach_pct": 0.44,
+      "mom_change_pct": 3.3,
+      "rolling_3m_avg": 2233.0
+    },
+    {
+      "year_month": "2013-11",
+      "complaints": 1997,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 20.3,
+      "sla_breach_pct": 0.6,
+      "mom_change_pct": -12.7,
+      "rolling_3m_avg": 2166.0
+    },
+    {
+      "year_month": "2013-12",
+      "complaints": 2081,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 18.2,
+      "sla_breach_pct": 0.53,
+      "mom_change_pct": 4.2,
+      "rolling_3m_avg": 2122.0
+    },
+    {
+      "year_month": "2014-01",
+      "complaints": 2449,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 19.1,
+      "sla_breach_pct": 0.69,
+      "mom_change_pct": 17.7,
+      "rolling_3m_avg": 2176.0
+    },
+    {
+      "year_month": "2014-02",
+      "complaints": 2416,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 18.1,
+      "sla_breach_pct": 0.99,
+      "mom_change_pct": -1.3,
+      "rolling_3m_avg": 2315.0
+    },
+    {
+      "year_month": "2014-03",
+      "complaints": 2549,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 17.6,
+      "sla_breach_pct": 0.27,
+      "mom_change_pct": 5.5,
+      "rolling_3m_avg": 2471.0
+    },
+    {
+      "year_month": "2014-04",
+      "complaints": 2575,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 17.0,
+      "sla_breach_pct": 0.7,
+      "mom_change_pct": 1.0,
+      "rolling_3m_avg": 2513.0
+    },
+    {
+      "year_month": "2014-05",
+      "complaints": 2336,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 19.0,
+      "sla_breach_pct": 0.43,
+      "mom_change_pct": -9.3,
+      "rolling_3m_avg": 2487.0
+    },
+    {
+      "year_month": "2014-06",
+      "complaints": 2294,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 20.8,
+      "sla_breach_pct": 0.52,
+      "mom_change_pct": -1.8,
+      "rolling_3m_avg": 2402.0
+    },
+    {
+      "year_month": "2014-07",
+      "complaints": 2501,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 19.2,
+      "sla_breach_pct": 0.48,
+      "mom_change_pct": 9.0,
+      "rolling_3m_avg": 2377.0
+    },
+    {
+      "year_month": "2014-08",
+      "complaints": 2409,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 20.8,
+      "sla_breach_pct": 1.16,
+      "mom_change_pct": -3.7,
+      "rolling_3m_avg": 2401.0
+    },
+    {
+      "year_month": "2014-09",
+      "complaints": 2359,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 22.1,
+      "sla_breach_pct": 0.55,
+      "mom_change_pct": -2.1,
+      "rolling_3m_avg": 2423.0
+    },
+    {
+      "year_month": "2014-10",
+      "complaints": 2378,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 21.9,
+      "sla_breach_pct": 0.5,
+      "mom_change_pct": 0.8,
+      "rolling_3m_avg": 2382.0
+    },
+    {
+      "year_month": "2014-11",
+      "complaints": 2132,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 22.5,
+      "sla_breach_pct": 0.56,
+      "mom_change_pct": -10.3,
+      "rolling_3m_avg": 2290.0
+    },
+    {
+      "year_month": "2014-12",
+      "complaints": 2240,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 19.9,
+      "sla_breach_pct": 0.71,
+      "mom_change_pct": 5.1,
+      "rolling_3m_avg": 2250.0
+    },
+    {
+      "year_month": "2015-01",
+      "complaints": 2404,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 22.0,
+      "sla_breach_pct": 0.83,
+      "mom_change_pct": 7.3,
+      "rolling_3m_avg": 2259.0
+    },
+    {
+      "year_month": "2015-02",
+      "complaints": 2501,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 22.5,
+      "sla_breach_pct": 0.44,
+      "mom_change_pct": 4.0,
+      "rolling_3m_avg": 2382.0
+    },
+    {
+      "year_month": "2015-03",
+      "complaints": 2776,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 22.7,
+      "sla_breach_pct": 0.5,
+      "mom_change_pct": 11.0,
+      "rolling_3m_avg": 2560.0
+    },
+    {
+      "year_month": "2015-04",
+      "complaints": 2743,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 21.6,
+      "sla_breach_pct": 0.84,
+      "mom_change_pct": -1.2,
+      "rolling_3m_avg": 2673.0
+    },
+    {
+      "year_month": "2015-05",
+      "complaints": 2747,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 21.1,
+      "sla_breach_pct": 0.25,
+      "mom_change_pct": 0.1,
+      "rolling_3m_avg": 2755.0
+    },
+    {
+      "year_month": "2015-06",
+      "complaints": 2956,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 22.4,
+      "sla_breach_pct": 0.47,
+      "mom_change_pct": 7.6,
+      "rolling_3m_avg": 2815.0
+    },
+    {
+      "year_month": "2015-07",
+      "complaints": 3067,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 22.3,
+      "sla_breach_pct": 0.59,
+      "mom_change_pct": 3.8,
+      "rolling_3m_avg": 2923.0
+    },
+    {
+      "year_month": "2015-08",
+      "complaints": 3066,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 19.7,
+      "sla_breach_pct": 0.59,
+      "mom_change_pct": -0.0,
+      "rolling_3m_avg": 3030.0
+    },
+    {
+      "year_month": "2015-09",
+      "complaints": 2983,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 19.8,
+      "sla_breach_pct": 0.67,
+      "mom_change_pct": -2.7,
+      "rolling_3m_avg": 3039.0
+    },
+    {
+      "year_month": "2015-10",
+      "complaints": 3288,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 19.4,
+      "sla_breach_pct": 0.4,
+      "mom_change_pct": 10.2,
+      "rolling_3m_avg": 3112.0
+    },
+    {
+      "year_month": "2015-11",
+      "complaints": 2953,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 21.7,
+      "sla_breach_pct": 0.85,
+      "mom_change_pct": -10.2,
+      "rolling_3m_avg": 3075.0
+    },
+    {
+      "year_month": "2015-12",
+      "complaints": 2958,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 19.4,
+      "sla_breach_pct": 0.54,
+      "mom_change_pct": 0.2,
+      "rolling_3m_avg": 3066.0
+    },
+    {
+      "year_month": "2016-01",
+      "complaints": 3235,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 19.5,
+      "sla_breach_pct": 1.11,
+      "mom_change_pct": 9.4,
+      "rolling_3m_avg": 3049.0
+    },
+    {
+      "year_month": "2016-02",
+      "complaints": 2951,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 18.7,
+      "sla_breach_pct": 0.85,
+      "mom_change_pct": -8.8,
+      "rolling_3m_avg": 3048.0
+    },
+    {
+      "year_month": "2016-03",
+      "complaints": 3159,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 20.7,
+      "sla_breach_pct": 0.73,
+      "mom_change_pct": 7.0,
+      "rolling_3m_avg": 3115.0
+    },
+    {
+      "year_month": "2016-04",
+      "complaints": 2981,
+      "dispute_flag_coverage_pct": 100.0,
+      "dispute_pct": 21.4,
+      "sla_breach_pct": 0.81,
+      "mom_change_pct": -5.6,
+      "rolling_3m_avg": 3030.0
+    },
+    {
+      "year_month": "2016-05",
+      "complaints": 3259,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 18.9,
+      "sla_breach_pct": 0.77,
+      "mom_change_pct": 9.3,
+      "rolling_3m_avg": 3133.0
+    },
+    {
+      "year_month": "2016-06",
+      "complaints": 3556,
+      "dispute_flag_coverage_pct": 99.7,
+      "dispute_pct": 18.6,
+      "sla_breach_pct": 1.04,
+      "mom_change_pct": 9.1,
+      "rolling_3m_avg": 3265.0
+    },
+    {
+      "year_month": "2016-07",
+      "complaints": 3608,
+      "dispute_flag_coverage_pct": 99.9,
+      "dispute_pct": 18.2,
+      "sla_breach_pct": 0.91,
+      "mom_change_pct": 1.5,
+      "rolling_3m_avg": 3474.0
+    },
+    {
+      "year_month": "2016-08",
+      "complaints": 4025,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 17.5,
+      "sla_breach_pct": 0.92,
+      "mom_change_pct": 11.6,
+      "rolling_3m_avg": 3730.0
+    },
+    {
+      "year_month": "2016-09",
+      "complaints": 4611,
+      "dispute_flag_coverage_pct": 99.8,
+      "dispute_pct": 19.6,
+      "sla_breach_pct": 4.81,
+      "mom_change_pct": 14.6,
+      "rolling_3m_avg": 4081.0
+    },
+    {
+      "year_month": "2016-10",
+      "complaints": 4252,
+      "dispute_flag_coverage_pct": 99.5,
+      "dispute_pct": 18.1,
+      "sla_breach_pct": 8.8,
+      "mom_change_pct": -7.8,
+      "rolling_3m_avg": 4296.0
+    },
+    {
+      "year_month": "2016-11",
+      "complaints": 3584,
+      "dispute_flag_coverage_pct": 99.1,
+      "dispute_pct": 18.2,
+      "sla_breach_pct": 7.65,
+      "mom_change_pct": -15.7,
+      "rolling_3m_avg": 4149.0
+    },
+    {
+      "year_month": "2016-12",
+      "complaints": 3695,
+      "dispute_flag_coverage_pct": 94.5,
+      "dispute_pct": 20.7,
+      "sla_breach_pct": 6.12,
+      "mom_change_pct": 3.1,
+      "rolling_3m_avg": 3844.0
+    },
+    {
+      "year_month": "2017-01",
+      "complaints": 3880,
+      "dispute_flag_coverage_pct": 74.7,
+      "dispute_pct": NaN,
+      "sla_breach_pct": 6.93,
+      "mom_change_pct": 5.0,
+      "rolling_3m_avg": 3720.0
+    },
+    {
+      "year_month": "2017-02",
+      "complaints": 3621,
+      "dispute_flag_coverage_pct": 17.8,
+      "dispute_pct": NaN,
+      "sla_breach_pct": 5.44,
+      "mom_change_pct": -6.7,
+      "rolling_3m_avg": 3732.0
+    },
+    {
+      "year_month": "2017-03",
+      "complaints": 3613,
+      "dispute_flag_coverage_pct": 11.3,
+      "dispute_pct": NaN,
+      "sla_breach_pct": 3.85,
+      "mom_change_pct": -0.2,
+      "rolling_3m_avg": 3705.0
+    }
+  ],
+  "emerging_risk": [
+    {
+      "year_month": "2012-03",
+      "top_firm_complaints": 287,
+      "top_firm_sla_breach_pct": 0.7,
+      "other_firms_sla_breach_pct": 3.19
+    },
+    {
+      "year_month": "2012-04",
+      "top_firm_complaints": 315,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 4.78
+    },
+    {
+      "year_month": "2012-05",
+      "top_firm_complaints": 424,
+      "top_firm_sla_breach_pct": 0.5,
+      "other_firms_sla_breach_pct": 5.82
+    },
+    {
+      "year_month": "2012-06",
+      "top_firm_complaints": 325,
+      "top_firm_sla_breach_pct": 0.3,
+      "other_firms_sla_breach_pct": 1.34
+    },
+    {
+      "year_month": "2012-07",
+      "top_firm_complaints": 302,
+      "top_firm_sla_breach_pct": 0.3,
+      "other_firms_sla_breach_pct": 0.96
+    },
+    {
+      "year_month": "2012-08",
+      "top_firm_complaints": 276,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 1.76
+    },
+    {
+      "year_month": "2012-09",
+      "top_firm_complaints": 245,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 0.98
+    },
+    {
+      "year_month": "2012-10",
+      "top_firm_complaints": 257,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 1.08
+    },
+    {
+      "year_month": "2012-11",
+      "top_firm_complaints": 214,
+      "top_firm_sla_breach_pct": 0.5,
+      "other_firms_sla_breach_pct": 1.16
+    },
+    {
+      "year_month": "2012-12",
+      "top_firm_complaints": 198,
+      "top_firm_sla_breach_pct": 1.0,
+      "other_firms_sla_breach_pct": 2.23
+    },
+    {
+      "year_month": "2013-01",
+      "top_firm_complaints": 259,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 0.28
+    },
+    {
+      "year_month": "2013-02",
+      "top_firm_complaints": 231,
+      "top_firm_sla_breach_pct": 0.9,
+      "other_firms_sla_breach_pct": 0.5
+    },
+    {
+      "year_month": "2013-03",
+      "top_firm_complaints": 317,
+      "top_firm_sla_breach_pct": 1.6,
+      "other_firms_sla_breach_pct": 0.18
+    },
+    {
+      "year_month": "2013-04",
+      "top_firm_complaints": 238,
+      "top_firm_sla_breach_pct": 0.8,
+      "other_firms_sla_breach_pct": 0.45
+    },
+    {
+      "year_month": "2013-05",
+      "top_firm_complaints": 232,
+      "top_firm_sla_breach_pct": 1.3,
+      "other_firms_sla_breach_pct": 0.7
+    },
+    {
+      "year_month": "2013-06",
+      "top_firm_complaints": 209,
+      "top_firm_sla_breach_pct": 0.5,
+      "other_firms_sla_breach_pct": 0.21
+    },
+    {
+      "year_month": "2013-07",
+      "top_firm_complaints": 263,
+      "top_firm_sla_breach_pct": 0.8,
+      "other_firms_sla_breach_pct": 0.31
+    },
+    {
+      "year_month": "2013-08",
+      "top_firm_complaints": 256,
+      "top_firm_sla_breach_pct": 1.2,
+      "other_firms_sla_breach_pct": 0.36
+    },
+    {
+      "year_month": "2013-09",
+      "top_firm_complaints": 263,
+      "top_firm_sla_breach_pct": 1.1,
+      "other_firms_sla_breach_pct": 0.26
+    },
+    {
+      "year_month": "2013-10",
+      "top_firm_complaints": 282,
+      "top_firm_sla_breach_pct": 0.7,
+      "other_firms_sla_breach_pct": 0.4
+    },
+    {
+      "year_month": "2013-11",
+      "top_firm_complaints": 227,
+      "top_firm_sla_breach_pct": 2.2,
+      "other_firms_sla_breach_pct": 0.4
+    },
+    {
+      "year_month": "2013-12",
+      "top_firm_complaints": 247,
+      "top_firm_sla_breach_pct": 0.8,
+      "other_firms_sla_breach_pct": 0.49
+    },
+    {
+      "year_month": "2014-01",
+      "top_firm_complaints": 276,
+      "top_firm_sla_breach_pct": 0.7,
+      "other_firms_sla_breach_pct": 0.69
+    },
+    {
+      "year_month": "2014-02",
+      "top_firm_complaints": 265,
+      "top_firm_sla_breach_pct": 0.4,
+      "other_firms_sla_breach_pct": 1.07
+    },
+    {
+      "year_month": "2014-03",
+      "top_firm_complaints": 264,
+      "top_firm_sla_breach_pct": 0.4,
+      "other_firms_sla_breach_pct": 0.26
+    },
+    {
+      "year_month": "2014-04",
+      "top_firm_complaints": 269,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 0.78
+    },
+    {
+      "year_month": "2014-05",
+      "top_firm_complaints": 245,
+      "top_firm_sla_breach_pct": 0.8,
+      "other_firms_sla_breach_pct": 0.38
+    },
+    {
+      "year_month": "2014-06",
+      "top_firm_complaints": 276,
+      "top_firm_sla_breach_pct": 1.8,
+      "other_firms_sla_breach_pct": 0.35
+    },
+    {
+      "year_month": "2014-07",
+      "top_firm_complaints": 273,
+      "top_firm_sla_breach_pct": 1.5,
+      "other_firms_sla_breach_pct": 0.36
+    },
+    {
+      "year_month": "2014-08",
+      "top_firm_complaints": 252,
+      "top_firm_sla_breach_pct": 1.2,
+      "other_firms_sla_breach_pct": 1.16
+    },
+    {
+      "year_month": "2014-09",
+      "top_firm_complaints": 261,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 0.62
+    },
+    {
+      "year_month": "2014-10",
+      "top_firm_complaints": 219,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 0.56
+    },
+    {
+      "year_month": "2014-11",
+      "top_firm_complaints": 223,
+      "top_firm_sla_breach_pct": 0.0,
+      "other_firms_sla_breach_pct": 0.63
+    },
+    {
+      "year_month": "2014-12",
+      "top_firm_complaints": 212,
+      "top_firm_sla_breach_pct": 0.5,
+      "other_firms_sla_breach_pct": 0.74
+    },
+    {
+      "year_month": "2015-01",
+      "top_firm_complaints": 209,
+      "top_firm_sla_breach_pct": 0.5,
+      "other_firms_sla_breach_pct": 0.87
+    },
+    {
+      "year_month": "2015-02",
+      "top_firm_complaints": 229,
+      "top_firm_sla_breach_pct": 0.4,
+      "other_firms_sla_breach_pct": 0.44
+    },
+    {
+      "year_month": "2015-03",
+      "top_firm_complaints": 248,
+      "top_firm_sla_breach_pct": 1.2,
+      "other_firms_sla_breach_pct": 0.44
+    },
+    {
+      "year_month": "2015-04",
+      "top_firm_complaints": 220,
+      "top_firm_sla_breach_pct": 1.8,
+      "other_firms_sla_breach_pct": 0.75
+    },
+    {
+      "year_month": "2015-05",
+      "top_firm_complaints": 276,
+      "top_firm_sla_breach_pct": 1.1,
+      "other_firms_sla_breach_pct": 0.16
+    },
+    {
+      "year_month": "2015-06",
+      "top_firm_complaints": 296,
+      "top_firm_sla_breach_pct": 1.4,
+      "other_firms_sla_breach_pct": 0.38
+    },
+    {
+      "year_month": "2015-07",
+      "top_firm_complaints": 284,
+      "top_firm_sla_breach_pct": 2.5,
+      "other_firms_sla_breach_pct": 0.4
+    },
+    {
+      "year_month": "2015-08",
+      "top_firm_complaints": 266,
+      "top_firm_sla_breach_pct": 2.6,
+      "other_firms_sla_breach_pct": 0.39
+    },
+    {
+      "year_month": "2015-09",
+      "top_firm_complaints": 264,
+      "top_firm_sla_breach_pct": 3.0,
+      "other_firms_sla_breach_pct": 0.44
+    },
+    {
+      "year_month": "2015-10",
+      "top_firm_complaints": 281,
+      "top_firm_sla_breach_pct": 2.1,
+      "other_firms_sla_breach_pct": 0.23
+    },
+    {
+      "year_month": "2015-11",
+      "top_firm_complaints": 250,
+      "top_firm_sla_breach_pct": 4.0,
+      "other_firms_sla_breach_pct": 0.55
+    },
+    {
+      "year_month": "2015-12",
+      "top_firm_complaints": 215,
+      "top_firm_sla_breach_pct": 3.7,
+      "other_firms_sla_breach_pct": 0.29
+    },
+    {
+      "year_month": "2016-01",
+      "top_firm_complaints": 241,
+      "top_firm_sla_breach_pct": 9.5,
+      "other_firms_sla_breach_pct": 0.43
+    },
+    {
+      "year_month": "2016-02",
+      "top_firm_complaints": 219,
+      "top_firm_sla_breach_pct": 5.9,
+      "other_firms_sla_breach_pct": 0.44
+    },
+    {
+      "year_month": "2016-03",
+      "top_firm_complaints": 249,
+      "top_firm_sla_breach_pct": 4.4,
+      "other_firms_sla_breach_pct": 0.41
+    },
+    {
+      "year_month": "2016-04",
+      "top_firm_complaints": 219,
+      "top_firm_sla_breach_pct": 6.4,
+      "other_firms_sla_breach_pct": 0.36
+    },
+    {
+      "year_month": "2016-05",
+      "top_firm_complaints": 225,
+      "top_firm_sla_breach_pct": 5.8,
+      "other_firms_sla_breach_pct": 0.4
+    },
+    {
+      "year_month": "2016-06",
+      "top_firm_complaints": 244,
+      "top_firm_sla_breach_pct": 6.6,
+      "other_firms_sla_breach_pct": 0.63
+    },
+    {
+      "year_month": "2016-07",
+      "top_firm_complaints": 228,
+      "top_firm_sla_breach_pct": 3.9,
+      "other_firms_sla_breach_pct": 0.71
+    },
+    {
+      "year_month": "2016-08",
+      "top_firm_complaints": 266,
+      "top_firm_sla_breach_pct": 7.5,
+      "other_firms_sla_breach_pct": 0.45
+    },
+    {
+      "year_month": "2016-09",
+      "top_firm_complaints": 790,
+      "top_firm_sla_breach_pct": 25.4,
+      "other_firms_sla_breach_pct": 0.55
+    },
+    {
+      "year_month": "2016-10",
+      "top_firm_complaints": 602,
+      "top_firm_sla_breach_pct": 57.5,
+      "other_firms_sla_breach_pct": 0.77
+    },
+    {
+      "year_month": "2016-11",
+      "top_firm_complaints": 420,
+      "top_firm_sla_breach_pct": 60.2,
+      "other_firms_sla_breach_pct": 0.66
+    },
+    {
+      "year_month": "2016-12",
+      "top_firm_complaints": 383,
+      "top_firm_sla_breach_pct": 54.8,
+      "other_firms_sla_breach_pct": 0.48
+    },
+    {
+      "year_month": "2017-01",
+      "top_firm_complaints": 318,
+      "top_firm_sla_breach_pct": 78.0,
+      "other_firms_sla_breach_pct": 0.59
+    },
+    {
+      "year_month": "2017-02",
+      "top_firm_complaints": 317,
+      "top_firm_sla_breach_pct": 57.7,
+      "other_firms_sla_breach_pct": 0.42
+    },
+    {
+      "year_month": "2017-03",
+      "top_firm_complaints": 317,
+      "top_firm_sla_breach_pct": 39.1,
+      "other_firms_sla_breach_pct": 0.46
+    }
+  ],
+  "data_quality": [
+    {
+      "check": "Rows loaded",
+      "value": 172529,
+      "treatment": "Both extracts combined"
+    },
+    {
+      "check": "Duplicate complaint IDs",
+      "value": 0,
+      "treatment": "Must be 0"
+    },
+    {
+      "check": "Unparseable received dates",
+      "value": 0,
+      "treatment": "Must be 0"
+    },
+    {
+      "check": "Issues without a risk theme",
+      "value": 0,
+      "treatment": "Taxonomy must cover every issue"
+    },
+    {
+      "check": "Sent to company before received",
+      "value": 1563,
+      "treatment": "Negative handling lag: date-entry error, flagged not dropped"
+    },
+    {
+      "check": "Routing lag over 30 days",
+      "value": 2185,
+      "treatment": "Outliers kept, reported separately"
+    },
+    {
+      "check": "Dispute flag blank",
+      "value": 7841,
+      "treatment": "Excluded from dispute-rate denominator"
+    },
+    {
+      "check": "Months with dispute flag on under 90% of complaints",
+      "value": 3,
+      "treatment": "Dispute rate not reported for these months (from Jan 2017)"
+    },
+    {
+      "check": "State missing",
+      "value": 2287,
+      "treatment": "Kept as 'Unknown'"
+    },
+    {
+      "check": "Still in progress",
+      "value": 788,
+      "treatment": "Open items at extract date"
+    }
+  ]
+}

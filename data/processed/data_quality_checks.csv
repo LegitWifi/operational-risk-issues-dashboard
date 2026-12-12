@@ -1,0 +1,11 @@
+check,value,treatment
+Rows loaded,172529,Both extracts combined
+Duplicate complaint IDs,0,Must be 0
+Unparseable received dates,0,Must be 0
+Issues without a risk theme,0,Taxonomy must cover every issue
+Sent to company before received,1563,"Negative handling lag: date-entry error, flagged not dropped"
+Routing lag over 30 days,2185,"Outliers kept, reported separately"
+Dispute flag blank,7841,Excluded from dispute-rate denominator
+Months with dispute flag on under 90% of complaints,3,Dispute rate not reported for these months (from Jan 2017)
+State missing,2287,Kept as 'Unknown'
+Still in progress,788,Open items at extract date

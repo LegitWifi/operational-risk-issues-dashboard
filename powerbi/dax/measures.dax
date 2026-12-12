@@ -1,0 +1,101 @@
+// =====================================================================
+// Operational Risk Issues Dashboard: DAX measures
+// Create a blank table called _Measures (Home > Enter data > OK) and add
+// each measure below to it. Table names match the CSVs in powerbi/data.
+// Drafted with a Gen-AI assistant (Claude) and checked against the SQL
+// results in data/processed (see docs/VALIDATION.md).
+// =====================================================================
+
+// ---------- Volume ----------
+Complaints = COUNTROWS ( fact_complaints )
+
+Open Items = SUM ( fact_complaints[is_open] )
+
+// ---------- Key risk indicators (KRIs) ----------
+SLA Breaches = SUM ( fact_complaints[is_untimely] )
+
+SLA Breach % = DIVIDE ( [SLA Breaches], [Complaints] )
+
+Disputed = SUM ( fact_complaints[is_disputed] )
+
+// COUNT ignores blanks, so this is the number of complaints that carry a dispute flag
+Dispute Flag Count = COUNT ( fact_complaints[is_disputed] )
+
+Dispute Flag Coverage % = DIVIDE ( [Dispute Flag Count], [Complaints] )
+
+// Data-quality rule: only report the dispute rate where at least 90% of complaints have the flag
+Dispute % =
+IF (
+    [Dispute Flag Coverage %] >= 0.9,
+    DIVIDE ( [Disputed], [Dispute Flag Count] )
+)
+
+Remediation % = DIVIDE ( SUM ( fact_complaints[is_relief] ), [Complaints] )
+
+Monetary Relief % = DIVIDE ( SUM ( fact_complaints[is_monetary_relief] ), [Complaints] )
+
+Late Routing % = DIVIDE ( SUM ( fact_complaints[is_late_routing] ), [Complaints] )
+
+Avg Days to Company = AVERAGE ( fact_complaints[days_to_company] )
+
+Vulnerable Customer % = DIVIDE ( SUM ( fact_complaints[is_vulnerable] ), [Complaints] )
+
+// ---------- Trend and time intelligence (needs dim_date marked as a date table) ----------
+Complaints LM = CALCULATE ( [Complaints], DATEADD ( dim_date[date], -1, MONTH ) )
+
+Complaints MoM % = DIVIDE ( [Complaints] - [Complaints LM], [Complaints LM] )
+
+Complaints PY = CALCULATE ( [Complaints], SAMEPERIODLASTYEAR ( dim_date[date] ) )
+
+Complaints YoY % = DIVIDE ( [Complaints] - [Complaints PY], [Complaints PY] )
+
+Complaints Rolling 3M Avg =
+DIVIDE (
+    CALCULATE ( [Complaints], DATESINPERIOD ( dim_date[date], MAX ( dim_date[date] ), -3, MONTH ) ),
+    3
+)
+
+// ---------- Root cause and concentration ----------
+Share of Complaints = DIVIDE ( [Complaints], CALCULATE ( [Complaints], ALLSELECTED ( dim_issue ) ) )
+
+// Pareto: running share of complaints, issues ordered from largest to smallest
+Pareto Cumulative % =
+VAR CurrentVolume = [Complaints]
+VAR Issues =
+    ADDCOLUMNS ( ALLSELECTED ( dim_issue[issue] ), "@Volume", [Complaints] )
+VAR Running =
+    SUMX ( FILTER ( Issues, [@Volume] >= CurrentVolume ), [@Volume] )
+RETURN
+    DIVIDE ( Running, SUMX ( Issues, [@Volume] ) )
+
+Share of SLA Breaches = DIVIDE ( [SLA Breaches], CALCULATE ( [SLA Breaches], ALL ( dim_company ) ) )
+
+// Positive = this issue / theme is disputed more often than average
+Dispute % vs Average = [Dispute %] - CALCULATE ( [Dispute %], ALL ( dim_issue ) )
+
+// ---------- Emerging-risk view: firm with the most SLA breaches vs everyone else ----------
+Top Breach Firm =
+VAR T = ADDCOLUMNS ( ALL ( dim_company[company] ), "@B", CALCULATE ( [SLA Breaches] ) )
+RETURN MAXX ( TOPN ( 1, T, [@B], DESC ), dim_company[company] )
+
+SLA Breach % Top Firm =
+VAR F = [Top Breach Firm]
+RETURN CALCULATE ( [SLA Breach %], dim_company[company] = F )
+
+SLA Breach % Other Firms =
+VAR F = [Top Breach Firm]
+RETURN CALCULATE ( [SLA Breach %], dim_company[company] <> F )
+
+// ---------- Status flags for conditional formatting ----------
+SLA Status =
+SWITCH ( TRUE (), [SLA Breach %] > 0.05, "Red", [SLA Breach %] > 0.02, "Amber", "Green" )
+
+// ---------- Data quality ----------
+Negative Lag Rows = CALCULATE ( [Complaints], fact_complaints[days_to_company] < 0 )
+
+// ---------- Dynamic titles and executive text ----------
+KPI Headline =
+"Complaints: " & FORMAT ( [Complaints], "#,0" )
+    & "  |  SLA breach: " & FORMAT ( [SLA Breach %], "0.0%" )
+    & "  |  Dispute: " & FORMAT ( [Dispute %], "0.0%" )
+    & "  |  Remediation: " & FORMAT ( [Remediation %], "0.0%" )
